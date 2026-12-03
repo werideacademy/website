@@ -49,8 +49,6 @@ window.WERIDE_CALENDAR = {
     { data: "2026-11-21", titolo: "Adult & 15+ Jump Camp",           orario: "14:00 – 16:30", luogo: "Bikeyard", ritrovo: "https://maps.app.goo.gl/7QZz7L7cQgZuTbof7", prezzo: "Fr. 60", cat: "jump" },
 
     // ---- Dicembre 2026
-    { data: "2026-12-05", titolo: "Academy Extra Ride – San Lucio / Monte Bar", luogo: "Monte Bar", cat: "uscite" },
-    { data: "2026-12-12", titolo: "Lady MTB – Intermediate",         luogo: "Bikeyard + Capriasca", cat: "lady" },
     { data: "2026-12-19", titolo: "XMas Jam",                        luogo: "Bikeyard",             cat: "eventi" },
 
     // ---- Gennaio 2027
