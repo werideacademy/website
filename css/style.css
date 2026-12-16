@@ -575,10 +575,8 @@ ul, ol { list-style: none; }
 .store-list span { color: var(--ink-2); font-size: .88rem; }
 .brand-list + .gear-title, .store-list + .gear-title { margin-top: 40px; }
 .steps { display: grid; gap: 14px; counter-reset: step; }
-.steps li { display: grid; grid-template-columns: 40px 1fr; gap: 16px; align-items: start; color: var(--ink-2); counter-increment: step; }
-.steps li::before { content: counter(step); display: grid; place-items: center; width: 40px; height: 40px; background: var(--teal); color: var(--black); font-family: var(--f-display); font-style: var(--display-style); font-size: 1.2rem; }
-.steps li { min-height: 40px; padding-top: 8px; }
-.steps li::before { margin-top: -8px; }
+.steps li { display: grid; grid-template-columns: 40px 1fr; gap: 16px; align-items: center; min-height: 40px; color: var(--ink-2); counter-increment: step; }
+.steps li::before { content: counter(step); display: grid; place-items: center; box-sizing: border-box; width: 40px; height: 40px; padding-top: 4px; line-height: 1; background: var(--teal); color: var(--black); font-family: var(--f-display); font-style: var(--display-style); font-size: 1.2rem; }
 .shop-deals { display: grid; gap: 10px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 .shop-deals li { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: baseline; }
 .shop-deals b { font-size: 1.7rem; color: var(--amber); }
