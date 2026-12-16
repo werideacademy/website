@@ -562,7 +562,6 @@ ul, ol { list-style: none; }
 .deal-stats b { font-size: clamp(2.2rem, 4vw, 3rem); color: var(--amber); }
 .deal-stats .deal-main b { font-size: clamp(3rem, 6vw, 4.6rem); color: var(--teal); }
 .deal-stats span { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
-.deal-note { margin-top: 20px; color: var(--ink-2); font-size: .92rem; max-width: 46ch; }
 .brand-list, .store-list { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .brand-list li { display: grid; grid-template-columns: 110px 1fr auto; align-items: center; gap: 20px; padding: 18px 22px; background: var(--bg); }
 .brand-list img { height: 26px; width: 100%; object-fit: contain; object-position: left center; filter: brightness(0) invert(1); opacity: .85; }
